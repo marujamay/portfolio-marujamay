@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio - Maryana Lima</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg:       #0b0f1a;
+      --surface:  #111827;
+      --card:     #1a2235;
+      --border:   #1e3a5f;
+      --accent:   #00d4ff;
+      --accent2:  #7c3aed;
+      --text:     #e2e8f0;
+      --muted:    #94a3b8;
+      --glow:     0 0 18px rgba(0,212,255,.35);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: 'Outfit', sans-serif; min-height: 100vh; overflow-x: hidden;
+    }
+    body::before {
+      content: ''; position: fixed; inset: 0; z-index: 0;
+      background-image: linear-gradient(rgba(0,212,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,212,255,.03) 1px, transparent 1px);
+      background-size: 40px 40px; pointer-events: none;
+    }
+    .container { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 60px 24px 80px; }
+    .hero { text-align: center; margin-bottom: 64px; }
+    .avatar {
+      width: 110px; height: 110px; border-radius: 50%; border: 2px solid var(--accent);
+      box-shadow: var(--glow); background: linear-gradient(135deg, var(--accent2), var(--accent));
+      display: flex; align-items: center; justify-content: center; font-size: 2.8rem; margin: 0 auto 28px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; letter-spacing: -1px;
+      background: linear-gradient(90deg, #fff 30%, var(--accent));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 10px;
+    }
+    .role-tag {
+      display: inline-flex; align-items: center; gap: 8px; background: rgba(0,212,255,.08);
+      border: 1px solid rgba(0,212,255,.25); color: var(--accent); font-family: 'Share Tech Mono', monospace;
+      font-size: .85rem; padding: 6px 16px; border-radius: 99px; margin-bottom: 22px;
+    }
+    .bio { color: var(--muted); font-size: 1.05rem; line-height: 1.7; max-width: 560px; margin: 0 auto; }
+    .section-title { font-family: 'Share Tech Mono', monospace; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 16px; margin-bottom: 64px; }
+    .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px 14px 18px; text-align: center; }
+    .skill-name { font-weight: 600; font-size: .9rem; color: var(--text); display: block; margin-top: 8px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 64px; }
+    .link-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 22px; border-radius: 8px; font-size: .9rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); color: var(--text); background: var(--card); }
+    .link-btn:hover { border-color: var(--accent); color: var(--accent); box-shadow: var(--glow); }
+    footer { text-align: center; font-family: 'Share Tech Mono', monospace; font-size: .75rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 28px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <section class="hero">
+    <div class="avatar">👩‍💻</div>
+    <h1>Maryana Lima de Sousa</h1>
+    <div class="role-tag">Estudante de Desenvolvimento de Sistemas</div>
+    <p class="bio">
+      Cursando Desenvolvimento de Sistemas na ETEC Albert Einstein. Apaixonada por tecnologia, busco expandir constantemente meus conhecimentos com foco em Cibersegurança e Proteção de Dados, com o objetivo de construir uma carreira sólida na área de Segurança da Informação.
+    </p>
+  </section>
+
+  <p class="section-title">// Stack de Tecnologias em Estudo</p>
+  <div class="skills-grid">
+    <div class="skill-card"><span class="skill-name">HTML5</span></div>
+    <div class="skill-card"><span class="skill-name">CSS3</span></div>
+    <div class="skill-card"><span class="skill-name">JavaScript</span></div>
+    <div class="skill-card"><span class="skill-name">MySQL</span></div>
+    <div class="skill-card"><span class="skill-name">Java</span></div>
+    <div class="skill-card"><span class="skill-name">C#</span></div>
+  </div>
+
+  <p class="section-title">// Contato & Atividades</p>
+  <div class="links">
+    <a href="https://github.com/marujamay" target="_blank" class="link-btn">🐙 GitHub Profile</a>
+    <a href="mailto:marylima200814@gmail.com" class="link-btn">✉️ E-mail</a>
+    <a href="portfolio-projetos.html" class="link-btn">🌐 Meus Projetos</a>
+    <a href="Git_comandos.html" class="link-btn">📄 Comandos Git</a>
+  </div>
+  <footer>feito por Maryana Lima &copy; 2026</footer>
+</div>
+</body>
+</html>
